@@ -1,1 +1,41 @@
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>aiMon Privacy Policy</title><meta name="description" content="Privacy policy and terms of use for the aiMon Chrome extension.">
+<link rel="icon" href="../icon.png"><meta name="color-scheme" content="light dark"><link rel="stylesheet" href="../style.css"></head>
+<body><div class="wrap"><header><a class="brand" href="../"><img src="../icon.png" alt="">aiMon</a>
+<nav><a href="../privacy/">Privacy</a><a href="../support/">Support</a></nav></header>
+<main class="doc">
+<h1>Privacy Policy and Terms of Use</h1>
+<p><strong>Effective date:</strong> November 9, 2026<br><strong>Contact:</strong> pkrish149@gmail.com</p>
+<p>aiMon is a browser extension that shows your own usage limits and reset times on claude.ai and chatgpt.com. It is an independent project and is not affiliated with, endorsed by, or sponsored by Anthropic or OpenAI.</p>
+<h2>Summary</h2>
+<p>The extension has no server, no account system, no analytics, and no advertising. <strong>It does not send any data to the developer or to any third party.</strong> Everything it handles stays in your browser.</p>
+<h2>What the extension accesses</h2>
+<ul>
+<li><strong>Usage information</strong> shown by claude.ai and chatgpt.com for your own account: percentage used, remaining counts, reset times and plan type. The extension reads this from the sites’ own responses and by making requests to those same sites using your existing logged-in session.</li>
+<li><strong>Your organization ID on claude.ai</strong>, taken from the page’s own requests or the <code>lastActiveOrg</code> cookie, to request your usage from claude.ai.</li>
+<li><strong>Your ChatGPT session token.</strong> To request your usage from chatgpt.com, the extension fetches the session token from chatgpt.com’s own session endpoint. The token is held in memory only, is sent only to chatgpt.com, and is never written to storage or sent anywhere else.</li>
+</ul>
+<p>The extension does <strong>not</strong> read, store, or transmit your conversations, prompts, or responses. While a reply streams, it scans the stream only to detect the site’s usage-limit event and the end of the reply; all other content is discarded immediately.</p>
+<h2>What is stored</h2>
+<p>Using <code>chrome.storage.local</code> on your device only: the latest usage numbers and reset times, the time they were last updated, and the most recent error message (if a refresh failed). This data is never synced or transmitted.</p>
+<h2>Sharing and sale</h2>
+<p>We do not sell, share, or transfer user data to anyone. We do not use data for advertising, credit decisions, or any purpose unrelated to showing you your usage.</p>
+<h2>Limited Use disclosure</h2>
+<p>The use of information received by aiMon will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide the extension’s single purpose of displaying your usage limits. It is not transferred to anyone, not used for advertising, not used to determine creditworthiness, and never read by humans.</p>
+<h2>Your choices</h2>
+<p>Uninstalling the extension deletes all of its stored data. You can also remove the extension’s data at any time from <code>chrome://extensions</code>.</p>
+<h2>Use at your own risk; no warranty; limitation of liability</h2>
+<p>aiMon is provided <strong>“as is” and “as available,” without warranties of any kind</strong>, express or implied, including any warranty of accuracy, reliability, availability, merchantability, fitness for a particular purpose, or non-infringement.</p>
+<p>By downloading, installing, or using the extension, you acknowledge and agree that:</p>
+<ul>
+<li>You use it <strong>entirely at your own risk</strong>, and you are aware of and accept those risks.</li>
+<li>The extension relies on internal, undocumented features of claude.ai and chatgpt.com that can change or stop working at any time without notice. The usage figures it displays may be delayed, incomplete, or inaccurate, and should not be treated as an authoritative record of your limits or billing. Always confirm with the official service.</li>
+<li>The developer is <strong>not responsible or liable</strong> for any loss, damage, or consequence arising from your use of, or inability to use, the extension. This includes, without limitation, reaching or exceeding a usage limit, loss of access to or action taken against your account by Anthropic, OpenAI, or any other party, loss of data, or any direct, indirect, incidental, or consequential damages.</li>
+<li>You are responsible for complying with the terms of service of the websites you use alongside the extension.</li>
+</ul>
+<p>To the maximum extent permitted by applicable law, the developer’s total liability for any claim relating to the extension is limited to zero. Some jurisdictions do not allow certain exclusions or limitations, so parts of this section may not apply to you, and nothing here limits rights you cannot lawfully waive.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this URL with an updated effective date.</p>
+</main><footer>aiMon is an independent project, not affiliated with, endorsed by, or sponsored by Anthropic or OpenAI.</footer>
+</div></body></html>
