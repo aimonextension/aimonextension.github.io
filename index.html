@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>aiMon: Monitor AI usage and limits</title><meta name="description" content="aiMon is a Chrome extension that shows your Claude and ChatGPT usage limits and reset times right in the chat box.">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body><div class="wrap">
+<header><a class="brand" href="./"><img src="icon.png" alt="">aiMon</a>
+<nav><a href="privacy/">Privacy</a><a href="support/">Support</a></nav></header>
+
+<main>
+<section class="hero">
+<div class="intro">
+<h1>Your Claude and ChatGPT limits, shown in the chat box</h1>
+<div><p class="lead mut">aiMon is a Chrome extension. It puts your usage and reset times under the text field on claude.ai and chatgpt.com, so there is no tab to open and no page to check.</p>
+<div class="actions"><a class="btn" href="https://chromewebstore.google.com/detail/jhlpfaakjbmkjfccndbemmaekppgigpl" target="_blank" rel="noopener">Add aiMon to Chrome</a><a href="privacy/">Read the privacy policy</a></div></div>
+</div>
+<div class="stack">
+<div class="shotwrap"><div class="shot win" role="img" aria-label="The Claude chat page with aiMon showing Session 7%, resets in 4h 47m, and Weekly 0%, resets in 4d 5h, as usage bars under the message box"><div aria-hidden="true">
+<div class="chrome"><i></i><i></i><i></i><span class="url">claude.ai</span></div>
+<div class="pg"><div class="side"><b class="serif">Claude</b><span>New chat</span><span>Chats</span><span>Projects</span><span>Artifacts</span><small>Recents</small><span>Budget spreadsheet</span><span>Cover letter edits</span><span>Python script help</span><span>Weekend meal plan</span></div>
+<div class="main"><div class="hi serif">Good evening</div>
+<div class="cbw"><div class="cb cc"><div class="r1"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg><span class="ph">Write a message…</span><span class="sp"></span><svg class="ic" viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M4.5 11.5a7.5 7.5 0 0 0 15 0M12 19v3"/></svg><svg class="ic xs" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg><svg class="ic" viewBox="0 0 24 24"><path d="M3 11v2M7.5 7v10M12 3.5v17M16.5 7v10M21 11v2"/></svg></div>
+<div class="r2"><span>Session: 7% · resets in 4h 47m</span><span class="b" style="--v:7%;--t:4.6%"><i></i><u></u></span><span class="b" style="--v:0%;--t:39.5%"><i></i><u></u></span><span>Weekly: 0% · resets in 4d 5h</span></div></div></div>
+<div class="pf"><span>Claude is AI and can make mistakes. Please double-check responses.</span><span><b>Sonnet 5.5</b> Medium</span></div></div></div></div></div></div>
+<div class="shotwrap"><div class="shot win gpw" role="img" aria-label="The ChatGPT page with aiMon showing Thinking 300 left, Images 120 left, Research 5 left, Uploads 80 left, and Monthly 0%, resets in 30d 0h under the message box"><div aria-hidden="true">
+<div class="chrome"><i></i><i></i><i></i><span class="url">chatgpt.com</span></div>
+<div class="pg"><div class="side"><b>ChatGPT</b><span>New chat</span><span>Search chats</span><span>Library</span><small>Chats</small><span>Budget spreadsheet</span><span>Cover letter edits</span><span>Python script help</span><span>Weekend meal plan</span></div>
+<div class="main"><div class="hi">What can I help with?</div>
+<div class="cbw"><div class="cb gg"><div class="r1"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg><span class="ph">Ask ChatGPT</span><span class="sp"></span><span class="think"><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M12 6.5C12 4.8 10.6 3.5 9 3.5S6 4.8 6 6.5c-2 .4-3.2 2-3 3.8-1.2 1-1.2 3 0 4-.2 1.8 1 3.6 3 3.9 0 1.6 1.3 2.8 3 2.8 1.6 0 3-1.2 3-2.8M12 6.5c0-1.7 1.4-3 3-3s3 1.3 3 3c2 .4 3.2 2 3 3.8 1.2 1 1.2 3 0 4 .2 1.8-1 3.6-3 3.9 0 1.6-1.3 2.8-3 2.8"/></svg>Think</span><svg class="ic" viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M4.5 11.5a7.5 7.5 0 0 0 15 0M12 19v3"/></svg><span class="go"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11v2M7.5 7v10M12 3.5v17M16.5 7v10M21 11v2"/></svg></span></div>
+<div class="r2"><span>Thinking: 300 left</span><span>Images: 120 left</span><span>Research: 5 left</span><span>Uploads: 80 left</span><span>Pasted files…</span><span class="mo">Monthly: 0% · resets in 30d 0h <span class="b" style="--v:0%;--t:1.5%"><i></i><u></u></span></span></div></div></div>
+<div class="pf"><span>ChatGPT can make mistakes. Check important info.</span></div></div></div></div></div></div>
+</div>
+</section>
+
+<section class="s"><h2>Open either site and the right limits appear</h2>
+<div class="two">
+<div class="card"><h3>Claude</h3><p>Your 5-hour session and 7-day usage, each with a countdown to its reset.</p></div>
+<div class="card"><h3>ChatGPT</h3><p>How many Thinking, Images, Research and Uploads you have left, plus the usage window.</p></div>
+</div></section>
+
+<section class="s"><div class="wrap" style="padding:0"><div class="two" style="align-items:center;gap:64px">
+<div><h2>The bar shows usage. The tick shows time.</h2>
+<p class="mut" style="margin-top:24px">The fill is how much of your limit window you have used. The white tick is how far through the window the clock is. When the fill stays behind the tick, you are using your limit slower than time passes.</p></div>
+<div class="pace">
+<div class="chat"><div class="m" style="margin-top:0"><b>Behind the tick</b><span>You are under pace</span><div class="bar" style="--v:30%;--t:55%"><i></i><u></u></div></div></div>
+<div class="chat"><div class="m" style="margin-top:0"><b>Past the tick</b><span>You are over pace</span><div class="bar" style="--v:78%;--t:55%"><i></i><u></u></div></div></div>
+</div></div></div></section>
+
+<section class="s"><h2>It reads your limits. It never reads your conversations.</h2>
+<div class="three">
+<div class="card ck"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#ff8a3d"/><path d="m8 14.5 4 4 8-9" fill="none" stroke="#101214" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Runs in your browser</h3><p>Usage numbers stay in local extension storage.</p></div></div>
+<div class="card ck"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#ff8a3d"/><path d="m8 14.5 4 4 8-9" fill="none" stroke="#101214" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>No account, no servers</h3><p>No analytics, no tracking, no ads.</p></div></div>
+<div class="card ck"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#ff8a3d"/><path d="m8 14.5 4 4 8-9" fill="none" stroke="#101214" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Only usage is read</h3><p>Your prompts and replies are never stored or sent.</p></div></div>
+<div class="card ck"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#ff8a3d"/><path d="m8 14.5 4 4 8-9" fill="none" stroke="#101214" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Uses what each site reports</h3><p>The figures come from your own account on claude.ai and chatgpt.com.</p></div></div>
+</div></section>
+</main>
+
+<footer>aiMon is an independent project, not affiliated with, endorsed by, or sponsored by Anthropic or OpenAI.</footer>
+</div></body></html>
